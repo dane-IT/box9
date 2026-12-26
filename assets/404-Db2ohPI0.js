@@ -1,0 +1,1 @@
+import"./main-CPfoFZAg.js";var e=document.querySelector(`.brake__disc`),t=0;document.querySelector(`.brake`).addEventListener(`click`,()=>{e.style.transform=`rotate(${t+=2}turn)`});
